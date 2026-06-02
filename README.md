@@ -12,6 +12,7 @@ It intentionally does not include the full Isaac Sim installation, Isaac Sim cac
 - `config/rmpflow/`: RMPflow robot description and configuration files.
 - `data/waam_paths/`: WAAM path JSON data.
 - `point_cloud_project/`: Isaac point cloud recorder and repair path generation code, plus checked-in point cloud sample/output data.
+- `project_assets/`: additional local USD, STEP, and helper files used by the simulation project.
 
 ## GitHub Setup
 
