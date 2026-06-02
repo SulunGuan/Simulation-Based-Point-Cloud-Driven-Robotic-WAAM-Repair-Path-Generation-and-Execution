@@ -11,6 +11,7 @@ It intentionally does not include the full Isaac Sim installation, Isaac Sim cac
 - `assets/workpieces/`: normal and damaged workpiece USD files.
 - `config/rmpflow/`: RMPflow robot description and configuration files.
 - `data/waam_paths/`: WAAM path JSON data.
+- `point_cloud_project/`: Isaac point cloud recorder and repair path generation code, plus checked-in point cloud sample/output data.
 
 ## GitHub Setup
 
@@ -61,3 +62,4 @@ Then verify in Isaac Sim that:
 - The URDF can resolve the STL meshes in `assets/robot/UR10_movable.SLDASM/meshes`.
 - Workpiece buttons load files from `assets/workpieces`.
 - WAAM execution loads `data/waam_paths/volume_0_waam.json`.
+- Point cloud processing scripts can be run from `point_cloud_project/isaac_pointcloud_recorder`.

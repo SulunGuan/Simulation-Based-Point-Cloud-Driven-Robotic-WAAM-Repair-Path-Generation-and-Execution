@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-05-22 23:41:56",
+  "parameters": {
+    "grid_resolution": 0.0015,
+    "surface_search_radius": 0.004,
+    "surface_fallback_radius": 0.01,
+    "footprint_radius": 0.006,
+    "min_repair_depth": 0.0015
+  },
+  "repair_volumes": [
+    {
+      "id": 0,
+      "scar_id": 0,
+      "method": "heightfield_reference_current_surface_difference",
+      "estimated_volume": 0.00027425886413405537,
+      "center": [
+        -0.0007963094003900118,
+        -0.0002554308840270515,
+        1.904249345078733
+      ],
+      "extent": [
+        0.12450000000000011,
+        0.20400000000000018,
+        0.012675708281282505
+      ],
+      "point_count": 23677,
+      "grid_resolution": 0.0015,
+      "valid_cells": 11294
+    }
+  ]
+}

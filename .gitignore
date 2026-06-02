@@ -1,6 +1,8 @@
 __pycache__/
 *.py[cod]
 *.pyo
+venv/
+.venv/
 
 .pytest_cache/
 .mypy_cache/
@@ -20,6 +22,10 @@ kit/cache/
 *.bak
 
 outputs/
-saved_pointclouds/
+/saved_pointclouds/
 render_output/
 synthetic_data/
+
+point_cloud_project/**/__pycache__/
+point_cloud_project/**/venv/
+point_cloud_project/**/.venv/
